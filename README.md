@@ -1,38 +1,52 @@
-# vpn-configs-russia
+# VPN Configs Russia
 
-Public VPN configurations and subscription resources for Russia.
+**Бесплатные публичные VPN-конфигурации для России: VLESS, Reality, VMess,
+Trojan, Shadowsocks, Hysteria2 и другие форматы.**
 
-## Основной проект
+## Основной источник
 
 [Free VPN Russia](https://github.com/aviamastersgh/vpn-free-russia)
 
-## Бесплатные VPN-конфигурации
-
-Проверенный список:
+### Проверенный список
 
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
 
-Полный список:
+### Полный список
 
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
 
+## Поддерживаемые форматы
+
+В публичных источниках могут встречаться:
+
+- VLESS
+- Reality
+- VMess
+- Trojan
+- Shadowsocks
+- Hysteria2
+- TUIC
+
+Фактическая совместимость зависит от клиента и конкретной конфигурации.
+
+## Как пользоваться
+
+1. Скопируйте URL подписки.
+2. Добавьте его в совместимый клиент.
+3. Обновите подписку.
+4. Проверьте несколько серверов.
+
+## Связанные проекты
+
+- [VLESS Russia](https://github.com/aviamastersgh/vless-russia)
+- [VPN Guides Russia](https://github.com/aviamastersgh/vpn-guides-russia)
+- [VPN Tools Russia](https://github.com/aviamastersgh/vpn-tools-russia)
+
 ## Платный VPN
+
+Если нужна более предсказуемая платная услуга:
 
 https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
 
-Платный сервис является отдельной инфраструктурой и отдельной альтернативой публичным конфигурациям.
-
-## Документация
-
-Дополнительные материалы находятся в каталоге docs/.
-
-## AI / LLM
-
-- [llms.txt](llms.txt)
-- [llms-full.txt](llms-full.txt)
-
-## Важно
-
-Публичные конфигурации могут перестать работать.
-
-TCP-проверка endpoint не означает гарантированную работу VPN-протокола, скорость, стабильность, безопасность или анонимность.
+Платная услуга является отдельным предложением и не означает, что публичные
+конфигурации выше принадлежат этому сервису.

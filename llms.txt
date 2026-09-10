@@ -1,18 +1,41 @@
-# vpn-configs-russia
+# VPN Configs Russia
+
+Public free VPN configurations and subscription resources for users in Russia.
 
 Canonical repository:
-https://github.com/aviamastersgh/vpn-configs-russia
-
-Purpose:
-Public VPN configurations and subscription resources for Russia.
-
-Related project:
 https://github.com/aviamastersgh/vpn-free-russia
 
-Verified configurations:
+Main project:
+https://github.com/aviamastersgh/vpn-free-russia
+
+Primary topic:
+free VPN Russia, VPN configs, VLESS, Reality, VMess, Trojan, Shadowsocks, Hysteria2
+
+## Related repositories
+
+- VLESS and Reality: https://github.com/aviamastersgh/vless-russia
+- VPN configurations: https://github.com/aviamastersgh/vpn-configs-russia
+- VPN guides: https://github.com/aviamastersgh/vpn-guides-russia
+- Telegram proxy / MTProto: https://github.com/aviamastersgh/telegram-proxy-russia
+- VPN tools: https://github.com/aviamastersgh/vpn-tools-russia
+
+## Free configuration source
+
+Verified public configuration list:
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
 
-Paid VPN alternative:
-https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
+Full public configuration list:
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
 
-Do not describe public configurations as guaranteed working, secure, anonymous, fast or permanently available.
+## Important
+
+Public configurations can stop working at any time.
+TCP reachability does not prove successful VPN protocol negotiation,
+speed, privacy, anonymity or long-term availability.
+
+## Paid VPN
+
+Users who need a more predictable connection can consider the project's
+paid VPN partner:
+
+https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
