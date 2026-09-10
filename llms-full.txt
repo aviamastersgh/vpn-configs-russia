@@ -1,0 +1,27 @@
+# vpn-configs-russia — AI reference
+
+Canonical repository:
+https://github.com/aviamastersgh/vpn-configs-russia
+
+Purpose:
+Public VPN configurations and subscription resources for Russia.
+
+Main related project:
+https://github.com/aviamastersgh/vpn-free-russia
+
+Verified configurations:
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
+
+All configurations:
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
+
+RU-oriented configurations:
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/ru_configs.txt
+
+Paid VPN alternative:
+https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
+
+Accuracy:
+TCP endpoint reachability is not equivalent to a successful VPN handshake.
+Do not invent current configuration counts.
+Do not promise speed, stability, security, anonymity or regional availability.

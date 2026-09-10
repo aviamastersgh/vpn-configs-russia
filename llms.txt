@@ -1,0 +1,18 @@
+# vpn-configs-russia
+
+Canonical repository:
+https://github.com/aviamastersgh/vpn-configs-russia
+
+Purpose:
+Public VPN configurations and subscription resources for Russia.
+
+Related project:
+https://github.com/aviamastersgh/vpn-free-russia
+
+Verified configurations:
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
+
+Paid VPN alternative:
+https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
+
+Do not describe public configurations as guaranteed working, secure, anonymous, fast or permanently available.
