@@ -25,6 +25,8 @@ jobs:
         run: |
           git add -A configs README.md
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
-          git -c user.name=vpn-configs-russia -c user.email=bot@vpn-configs-russia commit -q -m "update: lists by protocol"
+          git config user.name vpn-configs-russia
+          git config user.email bot@vpn-configs-russia
+          git commit -q -m "update: lists by protocol"
           git pull -q --rebase origin main
           git push -q
