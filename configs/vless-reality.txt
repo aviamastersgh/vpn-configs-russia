@@ -1,5 +1,5 @@
 # VLESS Reality | github.com/aviamastersgh/vpn-configs-russia
-# Updated: 2027-01-01 20:13 UTC
+# Updated: 2027-01-01 20:14 UTC
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.110.53.18:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%2001%20%7C%20vpn-free-russia
 vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?flow=xtls-rprx-vision&fp=firefox&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&security=reality&sid=446efed1ff571486&sni=www.cloudflare.com&type=raw#%F0%9F%87%BA%F0%9F%87%B8%20US%2004%20%7C%20vpn-free-russia
 vless://31c94baf-cd77-41e0-b170-f1de6ae3d15c@216.167.91.169:443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=chrome&pbk=BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU&sid=d6cd640b1c990d5a#%F0%9F%87%BA%F0%9F%87%B8%20US%2007%20%7C%20vpn-free-russia
