@@ -1,5 +1,5 @@
 # VLESS с TLS | github.com/aviamastersgh/vpn-configs-russia
-# Updated: 2027-01-01 20:14 UTC
+# Updated: 2027-01-01 20:55 UTC
 vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@104.16.230.132:443?security=tls&sni=lay-prairie-corporation-lines.trycloudflare.com&type=ws&host=lay-prairie-corporation-lines.trycloudflare.com&path=%2FAXiiovrXQp&allowInsecure=0&fp=qq#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@104.16.231.132:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=lay-prairie-corporation-lines.trycloudflare.com&type=ws&headerType=none&host=lay-prairie-corporation-lines.trycloudflare.com&path=%2FAXiiovrXQp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@lay-prairie-corporation-lines.trycloudflare.com:443?path=%2FAXiiovrXQp&security=tls&encryption=none&insecure=0&host=lay-prairie-corporation-lines.trycloudflare.com&fp=chrome&type=ws&allowInsecure=0&sni=lay-prairie-corporation-lines.trycloudflare.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
