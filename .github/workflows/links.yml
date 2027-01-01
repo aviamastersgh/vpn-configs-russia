@@ -1,0 +1,29 @@
+name: Links
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every link between files must lead to an existing file
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          bad = []
+          for f in pathlib.Path(".").rglob("*.md"):
+              for link in re.findall(r"\]\((?!https?://|#|mailto:)([^)#\s]+)", f.read_text(encoding="utf-8")):
+                  if not (f.parent / link).exists():
+                      bad.append(f"{f}: {link}")
+          print("\n".join(bad) or "ok")
+          sys.exit(bool(bad))
+          PY

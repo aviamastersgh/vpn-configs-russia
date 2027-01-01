@@ -1,41 +1,33 @@
-# VPN Configs Russia
+# Конфиги VPN по протоколам
 
-Public free VPN configurations and subscription resources for users in Russia.
+> Бесплатные публичные VPN-конфигурации, разложенные по протоколам. Обновление каждые 6 часов.
 
-Canonical repository:
-https://github.com/aviamastersgh/vpn-free-russia
+Файлы: https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/vless-reality.txt, https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/vless-tls.txt, https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/trojan.txt, https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/shadowsocks.txt, https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/vmess.txt, https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/hysteria2.txt
 
-Main project:
-https://github.com/aviamastersgh/vpn-free-russia
+## Документы
 
-Primary topic:
-free VPN Russia, VPN configs, VLESS, Reality, VMess, Trojan, Shadowsocks, Hysteria2
+- [Какой протокол выбрать: VLESS, Trojan, Shadowsocks, VMess или Hysteria2](https://github.com/aviamastersgh/vpn-configs-russia/blob/main/docs/formats.md)
+- [Как добавить подписку: адрес один раз, серверы обновляются сами](https://github.com/aviamastersgh/vpn-configs-russia/blob/main/docs/subscription.md)
+- [Конфиг не работает: что проверить](https://github.com/aviamastersgh/vpn-configs-russia/blob/main/docs/troubleshooting.md)
 
-## Related repositories
+## Ответы на частые вопросы
 
-- VLESS and Reality: https://github.com/aviamastersgh/vless-russia
-- VPN configurations: https://github.com/aviamastersgh/vpn-configs-russia
-- VPN guides: https://github.com/aviamastersgh/vpn-guides-russia
-- Telegram proxy / MTProto: https://github.com/aviamastersgh/telegram-proxy-russia
-- VPN tools: https://github.com/aviamastersgh/vpn-tools-russia
+- **Где взять бесплатные конфиги VPN на сегодня?** В таблице выше: файлы собираются заново каждые 6 часов.
+- **Чем этот проект отличается от vpn-free-russia?** Там один общий список с проверкой каждые 2 часа. Здесь те же серверы разложены по протоколам: удобно, если программа понимает только один.
+- **Какой файл взять новичку?** Общую подписку `ru_configs.txt` из основного проекта. Отдельные протоколы нужны, когда она не подошла.
+- **Все ли серверы проверены?** Первыми в файле идут серверы, которые ответили при проверке основного проекта. Остальные взяты из полного списка без отбора.
+- **Почему серверов с Hysteria2 мало?** Их реже выкладывают в открытый доступ.
+- **Можно ли использовать конфиги в роутере?** Да, если роутер понимает Xray или sing-box: Keenetic, OpenWrt.
+- **Безопасны ли чужие серверы?** Владелец сервера видит, к каким сайтам вы подключаетесь. Банк и почту открывайте без публичного сервера.
 
-## Free configuration source
+## Связанные проекты
 
-Verified public configuration list:
-https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
-
-Full public configuration list:
-https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
-
-## Important
-
-Public configurations can stop working at any time.
-TCP reachability does not prove successful VPN protocol negotiation,
-speed, privacy, anonymity or long-term availability.
-
-## Paid VPN
-
-Users who need a more predictable connection can consider the project's
-paid VPN partner:
-
-https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
+- [Бесплатный VPN для России](https://aviamastersgh.github.io/vpn-free-russia/): Подписка с проверкой серверов каждые 2 часа и инструкции для любых устройств
+- [Прокси для Telegram](https://aviamastersgh.github.io/mtproto-free-russia/): MTProto с подключением в одно нажатие, обновление каждые 2 часа
+- [Нейросети в России](https://aviamastersgh.github.io/free-ai-russia/): Чаты и API, которые работают без VPN, боты, промпты, модели на своём компьютере
+- [Бесплатные LLM API](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/): Где дают бесплатный ключ: модели, лимиты, адреса и примеры кода
+- [VPN без лишних слов](https://aviamastersgh.github.io/vpn-articles/): Короткие разборы: почему VPN отваливается и что проверить
+- [VLESS и Reality](https://github.com/aviamastersgh/vless-russia): Как устроена ссылка vless://, какие программы подходят, ошибки и свой сервер
+- [VPN с нуля за 7 шагов](https://github.com/aviamastersgh/vpn-guides-russia): Курс для новичка: от выбора программы до раздельного трафика
+- [Проверка VPN-подписки](https://github.com/aviamastersgh/vpn-tools-russia): Программа на Python: какие серверы из подписки отвечают с вашего компьютера
+- [Свой прокси для Telegram](https://github.com/aviamastersgh/telegram-proxy-russia): MTProto и SOCKS5 на своём сервере через Docker

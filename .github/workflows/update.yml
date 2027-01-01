@@ -1,0 +1,30 @@
+name: Update
+
+on:
+  schedule:
+    - cron: '37 */6 * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tests
+      - run: python3 scripts/split.py
+      - name: Save
+        run: |
+          git add -A configs README.md
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git -c user.name=vpn-configs-russia -c user.email=bot@vpn-configs-russia commit -q -m "update: lists by protocol"
+          git pull -q --rebase origin main
+          git push -q

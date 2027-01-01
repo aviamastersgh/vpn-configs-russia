@@ -1,9 +1,30 @@
-# Форматы VPN-конфигураций
+# Какой протокол выбрать: VLESS, Trojan, Shadowsocks, VMess или Hysteria2
 
-VLESS, VMess, Trojan, Shadowsocks, Hysteria2 и TUIC могут встречаться в публичных источниках. Выбор зависит от клиента и конкретного endpoint.
+Коротко: начните с **VLESS Reality**. Если на мобильном интернете не подключается, попробуйте **Hysteria2** или **Trojan**.
 
-[Verified configurations](https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt)
+| Протокол | Для чего | Где может не работать |
+|---|---|---|
+| VLESS Reality | Основной выбор, похож на обычный сайт | Сети с белым списком |
+| VLESS с TLS | Можно идти через CDN | Если заблокирован домен |
+| Trojan | Простой и совместимый | Если заблокирован домен |
+| Hysteria2 | Слабая связь, видео, игры | Сети, где режут UDP |
+| Shadowsocks | Старые устройства и роутеры | Строгие блокировки |
+| VMess | Запасной вариант | Сбивается, если спешат часы |
 
-[Основной проект](https://github.com/aviamastersgh/vpn-free-russia)
+## Какая программа что понимает
 
-[VPN Guides Russia](https://github.com/aviamastersgh/vpn-guides-russia)
+| Программа | VLESS Reality | Hysteria2 | Trojan, SS, VMess |
+|---|---|---|---|
+| Hiddify | Да | Да | Да |
+| v2rayNG | Да | Да | Да |
+| v2rayN | Да | Да | Да |
+| Karing | Да | Да | Да |
+| Happ | Да | Да | Да |
+
+Нужна последняя версия: старые не знают Reality и Hysteria2.
+
+## Как узнать протокол по ссылке
+
+Смотрите на начало: `vless://`, `trojan://`, `ss://`, `vmess://`, `hysteria2://` или `hy2://`. Что внутри ссылки VLESS: [разбор по частям](https://github.com/aviamastersgh/vless-russia/blob/main/docs/ssylka.md).
+
+<p><a href="../README.md"><strong>← К содержанию</strong></a></p>
