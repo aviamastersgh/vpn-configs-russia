@@ -1,5 +1,5 @@
 # Hysteria2 | github.com/aviamastersgh/vpn-configs-russia
-# Updated: 2027-01-01 20:06 UTC
+# Updated: 2027-01-01 20:10 UTC
 hysteria2://capadm0121188a%3A7GwCxrA3X6hhmf5ivbcHqNUl@66.70.179.198:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=KCxd7iT2uwrrWvLM#%F0%9F%87%A8%F0%9F%87%A6%20CA%2060%20%7C%20vpn-free-russia
 hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%252cjp%252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%2035%20%7C%20vpn-free-russia
 hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@109.107.189.78:443?sni=arena-pl.lalibobi.online#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
