@@ -17,16 +17,16 @@
 Не знаете, что выбрать, – начните с VLESS Reality.
 
 <!-- files:start -->
-Обновлено: 2027-01-02 00:22 UTC
+Обновлено: 2027-01-02 07:01 UTC
 
 | Протокол | Серверов | Адрес подписки |
 |---|---|---|
 | VLESS Reality | 300 | [`configs/vless-reality.txt`](https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/vless-reality.txt) |
 | VLESS с TLS | 300 | [`configs/vless-tls.txt`](https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/vless-tls.txt) |
-| Trojan | 108 | [`configs/trojan.txt`](https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/trojan.txt) |
+| Trojan | 133 | [`configs/trojan.txt`](https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/trojan.txt) |
 | Shadowsocks | 300 | [`configs/shadowsocks.txt`](https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/shadowsocks.txt) |
 | VMess | 300 | [`configs/vmess.txt`](https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/vmess.txt) |
-| Hysteria2 | 124 | [`configs/hysteria2.txt`](https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/hysteria2.txt) |
+| Hysteria2 | 81 | [`configs/hysteria2.txt`](https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/hysteria2.txt) |
 <!-- files:end -->
 
 Сверху в каждом файле серверы, которые ответили при проверке. До 300 в одном файле, без повторов.
